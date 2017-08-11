@@ -1,1 +1,1 @@
-## Space partitioning trees
+### Space partitioning trees
